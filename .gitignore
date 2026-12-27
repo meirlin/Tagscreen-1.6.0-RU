@@ -1,0 +1,17 @@
+# Local user data and generated files
+settings.ini
+input/*.fa
+input/*.fasta
+input/indexes.json
+_internal/cache/
+_internal/runs/
+RESULTS/
+_internal/server.json
+_internal/launcher.lock
+_internal/launch-*.txt
+_internal/launch-*.tmp
+*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
